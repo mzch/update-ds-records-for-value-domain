@@ -239,7 +239,7 @@ EOS
   $PDNSCMD $LISTCMD "$DOMAIN" >> "$LOGFILE" || exit 1
 
   if [[ $only_ZSK -ne 0 ]] ; then
-    retunr 1
+    return 1
   fi
 
   $PDNSCMD $SHOWCMD "$DOMAIN" > "$ZONEINFO" || exit 1
